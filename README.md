@@ -28,3 +28,13 @@
 <p align="center">
   <img src="https://i.gifer.com/3q60.gif" alt="Car Drive Loop" width="500"/>
 </p>
+
+<img src="./Coin.gif" alt="Coin" width="64" height="64" /> <img src="./Coin.gif" alt="Coin" width="64" height="64" /> <img src="./Coin.gif" alt="Coin" width="64" height="64" />
+
+
+
+<img src="./Gem Stone.gif" alt="Coin" width="64" height="64" /> <img src="./Gem Stone.gif" alt="Coin" width="64" height="64" />  <img src="./Gem Stone.gif" alt="Coin" width="64" height="64" /> 
+
+
+
+

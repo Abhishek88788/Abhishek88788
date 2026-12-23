@@ -35,8 +35,8 @@
 
 <img src="./Gem Stone.gif" alt="Coin" width="64" height="64" /> <img src="./Gem Stone.gif" alt="Coin" width="64" height="64" />  <img src="./Gem Stone.gif" alt="Coin" width="64" height="64" /> 
 
-
+<!-- 
 ![Animated ASCII](https://readme-svg-donut.vercel.app/api/badge?profile=donut&label=+&theme=dark&width=600&height=400&R1=1&R2=2&K2=5&scaleX=30&scaleY=15&speedX=2&speedY=1&animationSpeed=0.5&chars=.%2C-%7E%3A%3B%3D%21*%23%24%40&frames=200)
-
+-->
 
 

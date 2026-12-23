@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://i.gifer.com/X5NY.gif" alt="Hacker Animation" width="300"/>
+  <img src="https://i.gifer.com/X5NY.gif" alt="floting  astronaut" width="300"/>
 </p>
 <p align="center">
   <strong>Hi, I'm Abhishek 👨‍💻</strong><br>
